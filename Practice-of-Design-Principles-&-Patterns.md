@@ -3,8 +3,8 @@ Function: explain of what specific methods do
 Design Pattern: explain what design pattern you have used and why it fits the feature.
 
 1. Account
-Function: A feature that lets users create an account and log in. Account creation is done by creating a non-existent username and password.
-Design Pattern:
+* Function: A feature that lets users create an account and log in. Account creation is done by creating a non-existent username and password.
+* Design Pattern:
 
 2. Profile
 Function: A feature that allows users to set up a new profile or modify changes. Users are able to change profile details such as name, pronouns, year of study, the field of study, study styles, and preferred study buddy preferences. As of now, study buddy preferences include year(s) of study, field(s) of study, and study style(s).   
