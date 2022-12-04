@@ -12,7 +12,7 @@ Design Pattern: explain what design pattern you have used and why it fits the fe
 
 3. Matching Algorithm
 * Function: This feature is an algorithm that creates a Linked List of potential study buddies. Potential study buddies are determined by checking the current user's preferences against every other user's details; those with more details that match the current user's preferences are sorted at the front of the LinkedList.
-* Design Pattern: This algorithm follows a strategy design pattern. This design pattern was chosen keeping the future in mind. There may be more ways to compare a user's preferences against other details and these ways of comparing will inevitably keep piling up. By following a strategy design pattern, we can add new algorithms or modify existing ones without changing the code of the context or other strategies.
+
 
 4. Swiper
 * Function: This feature allows users to view their most compatible study buddy's profile. While seeing the study buddy's profile, the user can then send a request to match with the study buddy. This feature also allows a user to accept or reject another study buddy's request to match.
